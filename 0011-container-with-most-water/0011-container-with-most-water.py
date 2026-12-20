@@ -3,7 +3,7 @@ class Solution(object):
         R=0
         l=0
         r=len(height)-1
-        for i in range(len(height)):
+        while l<r:
             dis=r-l
             a=dis* min(height[l],height[r])
             if R<a:
