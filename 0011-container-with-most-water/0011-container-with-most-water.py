@@ -4,10 +4,8 @@ class Solution(object):
         l=0
         r=len(height)-1
         while l<r:
-            dis=r-l
-            a=dis* min(height[l],height[r])
-            if R<a:
-                R=a
+            a=(r-l)* min(height[l],height[r])
+            R=max(R,a)
             if height[l]<height[r]:
                 l+=1
             else: r-=1
